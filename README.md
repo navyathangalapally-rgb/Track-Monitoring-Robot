@@ -4,7 +4,7 @@ A railway track monitoring and live streaming robot developed for my Bachelor th
 
 This repository contains the work from my **Bachelor Thesis Project**:  
 **"Prototype of Railway Track Monitoring and Live Streaming Robot"**  
-developed at *Guru Nanak Institutions Technical Campus (affiliated to JNTU Hyderabad).*
+developed at *AURORA´s ENGINEERING COLLEGE (affiliated to JNTU Hyderabad).*
 
 ---
 
